@@ -131,6 +131,7 @@ let package = Package(
 
     .library(
       name: "SwiftExtract",
+      type: .dynamic,
       targets: ["SwiftExtract"]
     ),
 
@@ -384,7 +385,10 @@ let package = Package(
         .product(name: "SwiftParser", package: "swift-syntax"),
         .product(name: "SwiftSyntax", package: "swift-syntax"),
         .product(name: "SwiftSyntaxBuilder", package: "swift-syntax"),
+        .product(name: "SwiftJavaJNICore", package: "swift-java-jni-core"),
         "SwiftExtractConfigurationShared",
+        "SwiftJava",
+        "SwiftJavaRuntimeSupport",
       ],
       path: "Sources/SwiftExtract",
       resources: [
